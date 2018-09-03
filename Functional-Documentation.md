@@ -20,7 +20,7 @@ You need to follow below steps to use this in your current project
 1. Download & Install Alchemy(Alchemy4Tridion) in your CMS.
 2. Download the project from git. 
 3. Go to Final_ATK folder.
-4. Install the .atk file (Drag and Drop).
+4. Install the ViewWorkflow.a4t file (Drag and Drop).
 
 ## Support
 In case of any support please directly send a mail to us.
