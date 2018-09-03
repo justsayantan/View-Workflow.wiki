@@ -4,10 +4,9 @@ Welcome to the View-Workflow wiki!
 This document is going to describe the functional details.
 
 ## Team Members:
-***
 
-Sayantan Basu (justsayantan@gmail.com)
-Neetesh Narvaria ()
+* Sayantan Basu (justsayantan@gmail.com)
+* Neetesh Narvaria ()
 
 ## Functional Requirements:
 Most of the customer wants to visualize the workflow on the CMS only, which is not out of the box feature as of now.
@@ -30,7 +29,7 @@ In case of any support please send a mail to us.
 There is no other document apart from this.
 
 ## Branches and Contributions
-***
+
 We are using the following branching strategy:
 
 master - Represents the latest stable version. 
