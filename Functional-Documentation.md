@@ -32,8 +32,8 @@ There is no other document apart from this.
 
 We are using the following branching strategy:
 
-master - Represents the latest stable version. 
-develop - Represents the latest development version.
+* master - Represents the latest stable version. 
+* develop - Represents the latest development version.
 
 You can also contribute in case you want to add more features on it. If you wish to submit a Pull Request, it should normally be submitted on the develop branch, so it can be incorporated in the upcoming release. 
 Also please report issue or further features you want us to add on this. 
