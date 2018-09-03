@@ -22,8 +22,8 @@ You need to follow below steps to use this in your current project
 3. Go to Final_ATK folder.
 4. Install the .atk file (Drag and Drop).
 
-##Support
-In case of any support please send a mail to us.
+## Support
+In case of any support please directly send a mail to us.
 
 ## Documentation
 There is no other document apart from this.
